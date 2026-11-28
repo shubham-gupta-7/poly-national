@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Short description shown in Google search results -->
+  <meta name="description" content="Contact Poly National for quotes and enquiries on winding wires and cables.">
+  <title>Poly National | Contact Us</title>
+  <!-- Google Fonts (Poppins for headings, Inter for text). Needs internet; without it the browser uses system fonts. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <!-- All styling is in style.css -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- TOP NAVIGATION BAR (the same on every page). To add a page, add another <li> here and a link in each footer. -->
+<header class="site-header">
+  <div class="container nav">
+    <a href="index.html" class="logo"><img src="assets/logo.png" alt="Poly National"></a>
+    <button class="menu-btn" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li class="nav-cta"><a href="contact.html">Contact Us</a></li>
+    </ul>
+  </div>
+</header>
+
+<!-- PAGE CONTENT -->
+<main>
+  <!-- Page title banner -->
+  <div class="page-banner">
+    <div class="container">
+      <h1>Contact Us</h1>
+      <p>We'd love to hear from you.</p>
+    </div>
+  </div>
+
+  <!-- CONTACT DETAILS (left) and ENQUIRY FORM (right) -->
+  <section>
+    <div class="container contact-wrap">
+      <div class="reveal">
+        <span class="eyebrow">Get in touch</span>
+        <h2 style="margin-bottom:10px">Let's talk wires</h2>
+        <p style="color:var(--muted);margin-bottom:24px">Send us your requirements and we will get back to you.</p>
+        <!-- Contact detail cards. Edit the address, phone, email, fax and contact person here (and in the footer of each page). -->
+        <div class="info-card"><div class="ic">📍</div><div><strong>Address</strong><span>1546, Bhagirath Palace, Chandni Chowk, Delhi - 110006, India</span></div></div>
+        <div class="info-card"><div class="ic">📞</div><div><strong>Phone</strong><a href="tel:+911123873568">91-11-23873568</a> / <a href="tel:+911123862653">23862653</a></div></div>
+        <div class="info-card"><div class="ic">✉️</div><div><strong>Email</strong><a href="mailto:polynational@gmail.com">polynational@gmail.com</a></div></div>
+        <div class="info-card"><div class="ic">📠</div><div><strong>Fax</strong><span>91-11-65380162 / 23862662</span></div></div>
+        <div class="info-card"><div class="ic">👤</div><div><strong>Contact person</strong><span>Mr. Anupam Gupta — </span><a href="tel:+919810017482">+91 98100 17482</a></div></div>
+      </div>
+
+      <!-- Enquiry form. script.js checks the fields and sends it through Web3Forms (add your access key at the top of script.js). -->
+      <!-- The field names (name, email, phone, enquiry_type, message) become the labels in the email you receive. -->
+      <form id="contact-form" class="reveal" novalidate>
+        <div class="field">
+          <label for="name">Full name *</label>
+          <input type="text" id="name" name="name" placeholder="Your name">
+          <div class="error"></div>
+        </div>
+        <div class="field">
+          <label for="email">Email *</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com">
+          <div class="error"></div>
+        </div>
+        <div class="field">
+          <label for="phone">Phone</label>
+          <input type="tel" id="phone" name="phone" placeholder="Optional">
+          <div class="error"></div>
+        </div>
+        <div class="field">
+          <label for="subject">Enquiry type</label>
+          <select id="subject" name="enquiry_type">
+            <option>Request a quote</option>
+            <option>Submersible winding wires</option>
+            <option>House wires &amp; cables</option>
+            <option>Export enquiry</option>
+            <option>General enquiry</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="message">Message *</label>
+          <textarea id="message" name="message" placeholder="Tell us what you need (type, size, quantity)"></textarea>
+          <div class="error"></div>
+        </div>
+        <!-- Spam trap: hidden from people, bots tend to tick it -->
+        <div class="field" style="display:none"><input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"><div class="error"></div></div>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+        <!-- Success or error message shown after sending (the text is set in script.js) -->
+        <div class="form-success">Thank you! Your message has been received.</div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<!-- FOOTER (the same on every page): logo, page links and contact details -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="index.html" class="footer-logo"><img src="assets/logo.png" alt="Poly National"></a>
+        <p>An ISO 9001: 2008 certified company catering to the worldwide market with a comprehensive range of premium quality wires and cables.</p>
+      </div>
+      <div>
+        <h4>Pages</h4>
+        <a href="index.html">Home</a><a href="about.html">About</a><a href="products.html">Products</a><a href="contact.html">Contact Us</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>1546, Bhagirath Palace,<br>Chandni Chowk, Delhi - 110006<br><a href="tel:+911123873568">91-11-23873568</a> / <a href="tel:+911123862653" style="display:inline">23862653</a><br><a href="mailto:polynational@gmail.com">polynational@gmail.com</a></p>
+      </div>
+    </div>
+    <div class="copyright">&copy; <span class="year"></span> Poly National. All rights reserved.</div>
+  </div>
+</footer>
+
+<!-- All interactivity lives in script.js -->
+<script src="script.js"></script>
+</body>
+</html>

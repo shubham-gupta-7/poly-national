@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Short description shown in Google search results -->
+  <meta name="description" content="Submersible winding wires, PVC insulated wires and cables from Poly National, with specifications and size charts.">
+  <title>Poly National | Products</title>
+  <!-- Google Fonts (Poppins for headings, Inter for text). Needs internet; without it the browser uses system fonts. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <!-- All styling is in style.css -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- TOP NAVIGATION BAR (the same on every page). To add a page, add another <li> here and a link in each footer. -->
+<header class="site-header">
+  <div class="container nav">
+    <a href="index.html" class="logo"><img src="assets/logo.png" alt="Poly National"></a>
+    <button class="menu-btn" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li class="nav-cta"><a href="contact.html">Contact Us</a></li>
+    </ul>
+  </div>
+</header>
+
+<!-- PAGE CONTENT -->
+<main>
+  <!-- Page title banner -->
+  <div class="page-banner">
+    <div class="container">
+      <h1>Our Products</h1>
+      <p>Wires and cables built to international standards.</p>
+    </div>
+  </div>
+
+  <!-- PRODUCT LIST: filter buttons, search box and the product cards -->
+  <section>
+    <div class="container">
+      <div class="toolbar">
+        <!-- Filter buttons. data-filter must match a word in a card's data-category. -->
+        <div class="chips">
+          <button class="tab-btn active" data-filter="all">All</button>
+          <button class="tab-btn" data-filter="winding">Winding wires</button>
+          <button class="tab-btn" data-filter="cables">Cables &amp; accessories</button>
+          <button class="tab-btn" data-filter="frls">FRLS</button>
+        </div>
+        <input class="search" type="search" placeholder="Search products..." aria-label="Search products">
+      </div>
+
+      <div class="grid grid-3">
+        <!-- Product cards. data-category = the filter words for the card; the 'View details' button's data-open must match a key in PRODUCTS (script.js). -->
+        <article class="product-card tilt reveal" data-category="cables">
+          <div class="product-media"><span class="code-badge">Code 02</span><img src="assets/product-1-wires-cables.jpg" alt="Wires, cables and accessories packaging"></div>
+          <div class="product-body"><span class="tag">Cables &amp; accessories</span><h3>Wires, Cables &amp; Accessories</h3><p>HOUSESAFE multistrand PVC insulated wires and cables, flame retardant, with an insulation comparison and winding wire size chart.</p><button class="btn btn-primary btn-sm" data-open="wires-cables">View details</button></div>
+        </article>
+        <article class="product-card tilt reveal" data-category="winding frls">
+          <div class="product-media"><span class="code-badge">Code 03</span><img src="assets/product-2-submersible-winding.jpg" alt="Submersible winding wire packaging"></div>
+          <div class="product-body"><span class="tag">Winding wires · FRLS</span><h3>Submersible Winding Wire</h3><p>Single-core PVC FRLS insulated copper conductor, unsheathed, up to 1100 V.</p><button class="btn btn-primary btn-sm" data-open="submersible-winding">View details</button></div>
+        </article>
+        <article class="product-card tilt reveal" data-category="winding frls">
+          <div class="product-media"><span class="code-badge">Code 04</span><img src="assets/product-3-winding-wires.jpg" alt="Winding wires carton"></div>
+          <div class="product-body"><span class="tag">Winding wires · FRLS</span><h3>Winding Wires for Submersible Pumps</h3><p>Single-core copper conductor with PVC FRLS insulation, unsheathed, up to 1100 V.</p><button class="btn btn-primary btn-sm" data-open="winding-wires">View details</button></div>
+        </article>
+        <article class="product-card tilt reveal" data-category="winding frls">
+          <div class="product-media"><span class="code-badge">Code 08</span><img src="assets/product-4-pvc-insulated.jpg" alt="Coil of PVC insulated wire"></div>
+          <div class="product-body"><span class="tag">Winding wires · FRLS</span><h3>PVC Insulated Submersible Winding Wires</h3><p>PVC FRLS insulated copper conductor in sizes from 0.75 to 6 sq mm.</p><button class="btn btn-primary btn-sm" data-open="pvc-insulated">View details</button></div>
+        </article>
+      </div>
+      <!-- Shown by script.js when a search matches nothing -->
+      <p class="empty">No products match your search.</p>
+    </div>
+  </section>
+
+  <!-- SIZE FINDER: the drop-down and the circles are filled in by script.js (initFinder) -->
+  <section class="alt">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Interactive</span>
+        <h2>Submersible winding wire size finder</h2>
+        <p>Pick a nominal conductor diameter to see the overall diameter for each insulation type.</p>
+      </div>
+      <div class="finder reveal">
+        <div>
+          <label for="finder-dia">Nominal conductor diameter</label>
+          <select id="finder-dia"></select>
+          <div class="result-grid">
+            <div class="result"><b id="out-poly">-</b><span>Poly overall</span></div>
+            <div class="result"><b id="out-polymer">-</b><span>Polymer overall</span></div>
+            <div class="result"><b id="out-pvc">-</b><span>PVC overall</span></div>
+          </div>
+          <div class="result"><b id="out-res">-</b><span>Conductor resistance at 20°C</span></div>
+        </div>
+        <!-- Cross-section drawing: coloured ring = insulation, centre = copper. script.js changes the circle sizes. -->
+        <svg viewBox="0 0 330 130" role="img" aria-label="Cross-section comparison of poly, polymer and PVC insulated wire">
+          <g>
+            <circle id="ins-poly" cx="55" cy="58" r="20" fill="#ffb020"/><circle id="cu-poly" cx="55" cy="58" r="12" fill="#b87333"/>
+            <circle id="ins-polymer" cx="165" cy="58" r="20" fill="#f26a1b"/><circle id="cu-polymer" cx="165" cy="58" r="12" fill="#b87333"/>
+            <circle id="ins-pvc" cx="275" cy="58" r="20" fill="#7a4a2a"/><circle id="cu-pvc" cx="275" cy="58" r="12" fill="#b87333"/>
+          </g>
+          <g font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#6f5a4a" text-anchor="middle">
+            <text x="55" y="118">Poly</text><text x="165" y="118">Polymer</text><text x="275" y="118">PVC</text>
+          </g>
+        </svg>
+      </div>
+      <p class="note" style="text-align:center;margin-top:14px">Copper conductor shown in the centre. Sizes in mm, from the Poly National product page.</p>
+    </div>
+  </section>
+
+  <!-- CALL TO ACTION -->
+  <section class="cta">
+    <div class="container reveal">
+      <h2>Can't find the size you need?</h2>
+      <p>Tell us your requirements and we will help.</p>
+      <a href="contact.html" class="btn btn-light">Contact Us →</a>
+    </div>
+  </section>
+</main>
+
+<!-- PRODUCT POP-UP: empty until script.js fills .modal-inner when a product is opened -->
+<div class="modal" id="product-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+  <div class="modal-box">
+    <button class="modal-close" aria-label="Close">&times;</button>
+    <div class="modal-inner"></div>
+  </div>
+</div>
+
+<!-- FOOTER (the same on every page): logo, page links and contact details -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="index.html" class="footer-logo"><img src="assets/logo.png" alt="Poly National"></a>
+        <p>An ISO 9001: 2008 certified company catering to the worldwide market with a comprehensive range of premium quality wires and cables.</p>
+      </div>
+      <div>
+        <h4>Pages</h4>
+        <a href="index.html">Home</a><a href="about.html">About</a><a href="products.html">Products</a><a href="contact.html">Contact Us</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>1546, Bhagirath Palace,<br>Chandni Chowk, Delhi - 110006<br><a href="tel:+911123873568">91-11-23873568</a> / <a href="tel:+911123862653" style="display:inline">23862653</a><br><a href="mailto:polynational@gmail.com">polynational@gmail.com</a></p>
+      </div>
+    </div>
+    <div class="copyright">&copy; <span class="year"></span> Poly National. All rights reserved.</div>
+  </div>
+</footer>
+
+<!-- Floating 'Enquire' button (bottom left) -->
+<a href="contact.html" class="fab">✉ Enquire</a>
+<!-- All interactivity lives in script.js -->
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Short description shown in Google search results -->
+  <meta name="description" content="About Poly National — about thirty years of making winding wires and cables for the electrical and electronic industries.">
+  <title>Poly National | About Us</title>
+  <!-- Google Fonts (Poppins for headings, Inter for text). Needs internet; without it the browser uses system fonts. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <!-- All styling is in style.css -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- TOP NAVIGATION BAR (the same on every page). To add a page, add another <li> here and a link in each footer. -->
+<header class="site-header">
+  <div class="container nav">
+    <a href="index.html" class="logo"><img src="assets/logo.png" alt="Poly National"></a>
+    <button class="menu-btn" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li class="nav-cta"><a href="contact.html">Contact Us</a></li>
+    </ul>
+  </div>
+</header>
+
+<!-- PAGE CONTENT -->
+<main>
+  <!-- Page title banner -->
+  <div class="page-banner">
+    <div class="container">
+      <h1>About Poly National</h1>
+      <p>Wires and cables for the electrical and electronic industries.</p>
+    </div>
+  </div>
+
+  <!-- COMPANY PROFILE: text on the left, product photos on the right -->
+  <section>
+    <div class="container two-col">
+      <div class="reveal">
+        <span class="eyebrow">Company profile</span>
+        <h2 style="margin-bottom:16px">About thirty years of quality</h2>
+        <p>We are an ISO 9001: 2008 certified company catering to the worldwide market with a comprehensive range of premium quality wires and cables. We manufacture, supply and export winding wires for submersible pump motors, electrical cables and related wiring products.</p>
+        <p>For about thirty years we have served the electrical and electronic industries. Our products meet international standards and offer strong electrical, mechanical, thermal and chemical properties.</p>
+        <p style="margin-top:22px"><a class="btn btn-primary" href="products.html">See our products →</a></p>
+      </div>
+      <div class="about-visual reveal">
+        <img src="assets/product-1-wires-cables.jpg" alt="">
+        <img src="assets/product-2-submersible-winding.jpg" alt="">
+        <img src="assets/product-3-winding-wires.jpg" alt="">
+        <img src="assets/product-4-pvc-insulated.jpg" alt="">
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS: count-up numbers -->
+  <section class="stats">
+    <div class="container grid grid-4">
+      <div><div class="stat-num" data-count="30" data-suffix="+">0</div><div>Years in the industry</div></div>
+      <div><div class="stat-num" data-count="85" data-suffix="°C">0</div><div>PVC compound operating temperature</div></div>
+      <div><div class="stat-num" data-count="3">0</div><div>Insulation types</div></div>
+      <div><div class="stat-num" data-count="4">0</div><div>Product lines</div></div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS. The ISO wording also appears in the footer of every page, on the home page and in page descriptions: -->
+  <!-- search for 'ISO 9001' to find every place when you update it. -->
+  <section class="alt">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Credentials</span>
+        <h2>Certifications &amp; approvals</h2>
+      </div>
+      <div class="cert-grid">
+        <div class="cert reveal"><div class="big">🏅</div><strong>ISO 9001: 2008</strong><span>Certified company</span></div>
+        <div class="cert reveal"><div class="big">✔️</div><strong>RTC approved</strong><span>Approved by the RTC</span></div>
+        <div class="cert reveal"><div class="big">🇮🇳</div><strong>ISI mark</strong><span>First company in India to receive an ISI mark on poly insulated submersible winding wires</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW WE MAKE IT: clickable steps. The text of each step is in script.js (initStepper). -->
+  <section>
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">How we make it</span>
+        <h2>From copper rod to tested coil</h2>
+        <p>Click each step to see what happens.</p>
+      </div>
+      <div class="stepper reveal">
+        <div class="steps">
+          <button class="step-btn"><b>1</b>Virgin copper</button>
+          <button class="step-btn"><b>2</b>Insulation</button>
+          <button class="step-btn"><b>3</b>Coiling</button>
+          <button class="step-btn"><b>4</b>Testing</button>
+        </div>
+        <div class="step-panel"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OUR POLICY -->
+  <section class="alt">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Our policy</span>
+        <h2>Customer satisfaction, by all means</h2>
+      </div>
+      <div class="grid grid-3">
+        <div class="card reveal tilt"><div class="icon">🏆</div><h3>Best quality</h3><p>Systematic testing procedures and the latest technology.</p></div>
+        <div class="card reveal tilt"><div class="icon">💰</div><h3>Competitive prices</h3><p>Premium wires and cables at prices that work for your business.</p></div>
+        <div class="card reveal tilt"><div class="icon">🚚</div><h3>Timely delivery</h3><p>Dependable schedules for domestic and export orders.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CALL TO ACTION -->
+  <section class="cta">
+    <div class="container reveal">
+      <h2>Let's talk about your requirements</h2>
+      <p>Our team is ready to help with specifications, sizes and quotes.</p>
+      <a href="contact.html" class="btn btn-light">Contact Us →</a>
+    </div>
+  </section>
+</main>
+
+<!-- FOOTER (the same on every page): logo, page links and contact details -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="index.html" class="footer-logo"><img src="assets/logo.png" alt="Poly National"></a>
+        <p>An ISO 9001: 2008 certified company catering to the worldwide market with a comprehensive range of premium quality wires and cables.</p>
+      </div>
+      <div>
+        <h4>Pages</h4>
+        <a href="index.html">Home</a><a href="about.html">About</a><a href="products.html">Products</a><a href="contact.html">Contact Us</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>1546, Bhagirath Palace,<br>Chandni Chowk, Delhi - 110006<br><a href="tel:+911123873568">91-11-23873568</a> / <a href="tel:+911123862653" style="display:inline">23862653</a><br><a href="mailto:polynational@gmail.com">polynational@gmail.com</a></p>
+      </div>
+    </div>
+    <div class="copyright">&copy; <span class="year"></span> Poly National. All rights reserved.</div>
+  </div>
+</footer>
+
+<!-- Floating 'Enquire' button (bottom left) -->
+<a href="contact.html" class="fab">✉ Enquire</a>
+<!-- All interactivity lives in script.js -->
+<script src="script.js"></script>
+</body>
+</html>

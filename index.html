@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Short description shown in Google search results -->
+  <meta name="description" content="Poly National — ISO 9001: 2008 certified manufacturer, supplier and exporter of submersible winding wires, PVC insulated wires and cables from Delhi.">
+  <title>Poly National | Winding Wires &amp; Cables</title>
+  <!-- Google Fonts (Poppins for headings, Inter for text). Needs internet; without it the browser uses system fonts. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <!-- All styling is in style.css -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- TOP NAVIGATION BAR (the same on every page). To add a page, add another <li> here and a link in each footer. -->
+<header class="site-header">
+  <div class="container nav">
+    <a href="index.html" class="logo"><img src="assets/logo.png" alt="Poly National"></a>
+    <button class="menu-btn" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li class="nav-cta"><a href="contact.html">Contact Us</a></li>
+    </ul>
+  </div>
+</header>
+
+<!-- PAGE CONTENT -->
+<main>
+  <!-- HERO: headline with a typing effect, buttons and a floating photo collage -->
+  <section class="hero">
+    <!-- Decorative animated wire lines behind the hero (purely visual) -->
+    <svg class="wire-bg" viewBox="0 0 1200 600" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M-20 420 C 200 200, 400 560, 640 340 S 1000 120, 1240 300"/>
+      <path d="M-20 520 C 260 340, 480 600, 700 440 S 1040 260, 1240 420"/>
+      <path d="M-20 320 C 180 120, 460 420, 720 220 S 1020 40, 1240 180"/>
+    </svg>
+    <div class="container hero-grid">
+      <div>
+        <span class="pill" style="margin-bottom:18px;display:inline-block">ISO 9001: 2008 certified company</span>
+        <!-- The words in data-words are typed one after another by script.js. Edit that list to change what is typed. -->
+        <h1>Premium quality <span class="typed-wrap"><span class="typed" data-words='["submersible winding wires","PVC insulated wires","house wires &amp; cables","poly &amp; polymer wires"]'>submersible winding wires</span></span></h1>
+        <p class="lead">For the worldwide market: manufacturers, suppliers and exporters from Delhi, serving the electrical and electronic industries for about thirty years.</p>
+        <div class="actions">
+          <a href="products.html" class="btn btn-primary">Explore Products →</a>
+          <a href="contact.html" class="btn btn-ghost">Get a Quote</a>
+        </div>
+        <div class="hero-badges">
+          <span class="pill">RTC approved</span>
+          <span class="pill">First ISI mark in India on poly insulated submersible winding wire</span>
+        </div>
+      </div>
+      <!-- Floating product photos (right side of the hero) -->
+      <div class="collage" aria-hidden="true">
+        <div class="ring"></div>
+        <div class="frame f1"><img src="assets/product-1-wires-cables.jpg" alt=""></div>
+        <div class="frame f2"><img src="assets/product-2-submersible-winding.jpg" alt=""></div>
+        <div class="frame f3"><img src="assets/product-3-winding-wires.jpg" alt=""></div>
+        <div class="frame f4"><img src="assets/product-4-pvc-insulated.jpg" alt=""></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Scrolling highlights strip. The list is repeated twice so the loop is seamless: -->
+  <!-- when you edit an item, edit it in both halves. -->
+  <div class="marquee" aria-label="Highlights">
+    <div class="marquee-track">
+      <span>ISO 9001: 2008 certified</span><span>Virgin electrical "A" grade copper</span><span>85°C rated PVC compound</span><span>RTC approved</span><span>First ISI mark in India on poly insulated submersible winding wire</span><span>Automatic coiling with high-voltage testing</span>
+      <span>ISO 9001: 2008 certified</span><span>Virgin electrical "A" grade copper</span><span>85°C rated PVC compound</span><span>RTC approved</span><span>First ISI mark in India on poly insulated submersible winding wire</span><span>Automatic coiling with high-voltage testing</span>
+    </div>
+  </div>
+
+  <!-- FEATURED PRODUCTS: slideshow of the four products -->
+  <section>
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Our range</span>
+        <h2>Featured Products</h2>
+        <p>Swipe, click or let it play. Open any product for specifications and size charts.</p>
+      </div>
+      <!-- Each .car-slide is one product. Arrows, dots, swiping and autoplay are handled by script.js. -->
+      <!-- The 'View details' links open that product's pop-up on the Products page (products.html#key). -->
+      <div class="carousel reveal">
+        <div class="car-viewport">
+          <div class="car-track">
+            <div class="car-slide">
+              <div class="car-media"><img src="assets/product-1-wires-cables.jpg" alt="Poly National wires, cables and accessories packaging"></div>
+              <div class="car-body"><h3>Wires, Cables &amp; Accessories</h3><p>HOUSESAFE multistrand PVC insulated wires and cables: flame retardant and made from 100% pure electrolytic copper.</p><div><a class="btn btn-primary btn-sm" href="products.html#wires-cables">View details</a></div></div>
+            </div>
+            <div class="car-slide">
+              <div class="car-media"><img src="assets/product-2-submersible-winding.jpg" alt="Poly National submersible winding wire packaging"></div>
+              <div class="car-body"><h3>Submersible Winding Wire</h3><p>Single-core PVC FRLS insulated copper conductor, unsheathed, for voltages up to and including 1100 V (IS 694-1990).</p><div><a class="btn btn-primary btn-sm" href="products.html#submersible-winding">View details</a></div></div>
+            </div>
+            <div class="car-slide">
+              <div class="car-media"><img src="assets/product-3-winding-wires.jpg" alt="Poly National winding wires carton"></div>
+              <div class="car-body"><h3>Winding Wires for Submersible Pumps</h3><p>Single-core copper conductor with PVC FRLS insulation, rated up to 1100 V (IS 694-1990).</p><div><a class="btn btn-primary btn-sm" href="products.html#winding-wires">View details</a></div></div>
+            </div>
+            <div class="car-slide">
+              <div class="car-media"><img src="assets/product-4-pvc-insulated.jpg" alt="Coil of Poly National PVC insulated wire"></div>
+              <div class="car-body"><h3>PVC Insulated Submersible Winding Wires</h3><p>PVC FRLS insulated copper conductor in sizes from 0.75 to 6 sq mm, with an 85°C rated compound.</p><div><a class="btn btn-primary btn-sm" href="products.html#pvc-insulated">View details</a></div></div>
+            </div>
+          </div>
+        </div>
+        <button class="car-btn car-prev" aria-label="Previous">&#8249;</button>
+        <button class="car-btn car-next" aria-label="Next">&#8250;</button>
+        <div class="car-dots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS: numbers count up when scrolled into view (data-count = final number, data-suffix = text after it) -->
+  <section class="stats">
+    <div class="container grid grid-4">
+      <div><div class="stat-num" data-count="30" data-suffix="+">0</div><div>Years serving industry</div></div>
+      <div><div class="stat-num" data-count="85" data-suffix="°C">0</div><div>PVC compound operating temperature</div></div>
+      <div><div class="stat-num" data-count="3">0</div><div>Insulation types: poly, polymer, PVC</div></div>
+      <div><div class="stat-num">ISI</div><div>Mark on poly insulated winding wire</div></div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US: six hover cards -->
+  <section class="alt">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Why choose us</span>
+        <h2>Best quality, competitive prices, timely delivery</h2>
+        <p>Our fundamental policy is to satisfy customer needs and requirements by all means.</p>
+      </div>
+      <div class="grid grid-3x">
+        <div class="card reveal tilt"><div class="icon">🔌</div><h3>Virgin copper</h3><p>Made from virgin electrical "A" grade copper rods, giving excellent resistance characteristics.</p></div>
+        <div class="card reveal tilt"><div class="icon">🌡️</div><h3>Higher heat rating</h3><p>Our PVC compound is rated to an 85°C operating temperature, against 70°C for most other wires.</p></div>
+        <div class="card reveal tilt"><div class="icon">🧪</div><h3>Tested coils</h3><p>Automatic coiling machines run inline with extruders for accurate diameter control and high-voltage testing.</p></div>
+        <div class="card reveal tilt"><div class="icon">🛡️</div><h3>Abrasion resistant</h3><p>Insulation resists damage during installation, especially when wire is pulled through conduit.</p></div>
+        <div class="card reveal tilt"><div class="icon">🌍</div><h3>Worldwide market</h3><p>We manufacture, supply and export wires and cables to customers in India and overseas.</p></div>
+        <div class="card reveal tilt"><div class="icon">🏅</div><h3>Certified &amp; approved</h3><p>ISO 9001: 2008 certified and RTC approved, with the first ISI mark in India on poly insulated submersible winding wire.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSULATION COMPARISON TOOL: the bars are drawn by script.js from the ratings stored in the INSUL data -->
+  <section>
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Interactive</span>
+        <h2>Compare insulation types</h2>
+        <p>See how poly, polymer and PVC insulation rate across ten properties.</p>
+      </div>
+      <div class="compare reveal" id="compare">
+        <div class="tabs">
+          <button class="tab-btn active" data-type="all">Compare all</button>
+          <button class="tab-btn" data-type="poly">Poly</button>
+          <button class="tab-btn" data-type="polymer">Polymer</button>
+          <button class="tab-btn" data-type="pvc">PVC</button>
+        </div>
+        <div class="legend"><span class="l-poly">Poly</span><span class="l-polymer">Polymer</span><span class="l-pvc">PVC</span></div>
+        <div class="bars"></div>
+        <p class="note">Ratings from the product page: Excellent, Good, Fair, Poor. Where a range is given (for example "Good to Fair") the bar shows the midpoint.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- APPLICATIONS: where the wires are used -->
+  <section class="alt">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Applications</span>
+        <h2>Where our wires are used</h2>
+      </div>
+      <div class="grid grid-4">
+        <div class="card reveal tilt"><div class="icon">⚙️</div><h3>Motors &amp; pumps</h3><p>Electric motors and mono-block pumps.</p></div>
+        <div class="card reveal tilt"><div class="icon">🌬️</div><h3>Appliances</h3><p>Mixers, fans and cooler pumps.</p></div>
+        <div class="card reveal tilt"><div class="icon">🔋</div><h3>Power backup</h3><p>Generators and inverters.</p></div>
+        <div class="card reveal tilt"><div class="icon">📟</div><h3>Electronics</h3><p>Electronic gadgets and other allied machinery, equipment and instruments.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ: click a question to open it (one open at a time). Add another <details> block for a new question. -->
+  <section>
+    <div class="container">
+      <div class="section-head reveal"><span class="eyebrow">FAQ</span><h2>Quick answers</h2></div>
+      <div class="faq reveal">
+        <details open><summary>What insulation types do you offer?</summary><p>We make poly insulated, polymer insulated and PVC insulated submersible winding wires, plus house wires and cables.</p></details>
+        <details><summary>What copper do you use?</summary><p>Virgin electrical "A" grade copper rods, which give excellent resistance characteristics.</p></details>
+        <details><summary>What is the operating temperature of your PVC compound?</summary><p>Our PVC compound is rated to 85°C, whereas most other wires are rated to 70°C.</p></details>
+        <details><summary>Do you export?</summary><p>Yes. We are manufacturers, suppliers and exporters, catering to the worldwide market.</p></details>
+        <details><summary>How do I get a quote?</summary><p>Use the <a href="contact.html">contact form</a>, email polynational@gmail.com or call 91-11-23873568 / 23862653.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CALL TO ACTION -->
+  <section class="cta">
+    <div class="container reveal">
+      <h2>Need the right wire for your application?</h2>
+      <p>Tell us the type, size and quantity. We will get back to you.</p>
+      <a href="contact.html" class="btn btn-light">Contact Us →</a>
+    </div>
+  </section>
+</main>
+
+<!-- FOOTER (the same on every page): logo, page links and contact details -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="index.html" class="footer-logo"><img src="assets/logo.png" alt="Poly National"></a>
+        <p>An ISO 9001: 2008 certified company catering to the worldwide market with a comprehensive range of premium quality wires and cables.</p>
+      </div>
+      <div>
+        <h4>Pages</h4>
+        <a href="index.html">Home</a><a href="about.html">About</a><a href="products.html">Products</a><a href="contact.html">Contact Us</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>1546, Bhagirath Palace,<br>Chandni Chowk, Delhi - 110006<br><a href="tel:+911123873568">91-11-23873568</a> / <a href="tel:+911123862653" style="display:inline">23862653</a><br><a href="mailto:polynational@gmail.com">polynational@gmail.com</a></p>
+      </div>
+    </div>
+    <div class="copyright">&copy; <span class="year"></span> Poly National. All rights reserved.</div>
+  </div>
+</footer>
+
+<!-- Floating 'Enquire' button (bottom left) -->
+<a href="contact.html" class="fab">✉ Enquire</a>
+<!-- All interactivity lives in script.js -->
+<script src="script.js"></script>
+</body>
+</html>
